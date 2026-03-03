@@ -1,0 +1,5 @@
+{
+  "name": "FactoryFloor Monitor",
+  "description": "Real-time factory floor monitoring system for autoclaves and industrial machinery.",
+  "requestFramePermissions": []
+}
